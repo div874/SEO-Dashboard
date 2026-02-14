@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+service_account.json
+
+# OS
+.DS_Store
+Thumbs.db
